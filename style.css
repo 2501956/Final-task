@@ -1,0 +1,48 @@
+body {
+   background-color: lightblue;
+   font-family: Arial, sans-serif;
+   color: darkslategray;
+   line-height: 1.8;
+   margin: 30px;
+   padding: 20px;
+}
+h1 {
+    color: navy;
+    text-align: center;
+     background-color: aliceblue;
+     padding: 20px;
+     border-radius: 12px;
+}
+h2 
+
+[
+   color: teal;
+   border-bottom: 2px solid teal;
+   padding-bottom: 8px;
+]
+p , li {
+    font-size: 18px;
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+table {
+     width: 100%;
+     border-collapse: collapse;
+     background-color: white;
+}
+th , td {
+   border: 1px solid gray;
+    padding: 12px;
+    text-align: center;
+}
+th {
+   background-color: teal;
+   color: white;
+}
+a {
+    color: blue;
+}
